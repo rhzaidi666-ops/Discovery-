@@ -1,0 +1,6 @@
+{
+  "name": "StreamPulse",
+  "description": "Multi-platform media aggregator and downloader with unified search, release year and country filters, multi-quality selection, pause/resume download manager, and Android Scoped Storage integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
